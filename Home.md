@@ -1,0 +1,2 @@
+Welcome to the CS478_Project wiki!
+For our project we are making a banking website where a user can log in and input multiple credit cards into the website and from there they can from one place see their total and individual balances on their cards as well as to withdraw or deposit.
