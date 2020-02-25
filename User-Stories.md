@@ -1,8 +1,8 @@
 User Stories and Prioritization:
 
 * 1: 
-Title: Log in feature
-Priority: 1
+- Title: Log in feature
+- Priority: 1
 Units (Story Points): 3
 As a customer I want to be able to log into my account so that I can manage my credit cards.
 * 2:
