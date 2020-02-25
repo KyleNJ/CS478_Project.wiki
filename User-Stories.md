@@ -5,49 +5,49 @@ Title: Log in feature
 Priority: 1
 Units (Story Points): 3
 As a customer I want to be able to log into my account so that I can manage my credit cards.
-2:
+* 2:
 Title: Registration
 Priority: 1
 Units (Story Points): 3
 As a user I want to be able to register my account so that I can enter my information to manage my credit cards.
-3:
+* 3:
 Title: Web Page
 Priority: 1
 Units (Story Points): -
 As user I want to be able to navigate the site easily in order to input and manage my credit cards.
-4:
+* 4:
 Title: Add Credit Cards
 Priority: 1
 Units (Story Points): 4
 As a customer I want to be able to add my credit cards in order to manage them.
-5:
+* 5:
 Title: Remove Credit Cards
 Priority: 1
 Units (Story Points): 4
 As a user I want to be able to remove my credit cards so that I can manage only the ones I want.
-6:
+* 6:
 Title: Add Credit From Multiple Countries
 Priority: 1
 Units (Story Points): 4
 As user I want to be able to manage credit from multiple countries in order to manage all my accounts.
-7:
+* 7:
 Title: User Settings
 Priority: 1
 Units (Story Points): - 
 As a user I want to be able to adjust my settings on the website in order to better manage my credit cards.
-8:
+* 8:
 Title: Code Generation
 Priority: 1
 Units (Story Points): -
 As a user I want to be able to use the website to manage my credit cards.
-9:
+* 9:
 Title: Change Name, Surname
 Priority: 1
 Units (Story Points): - 
 As a user I want to be able to change my name or surname in order to reflect who owns the cards.
 
 
-: 
+* 10: 
 Title: Streamline Web Page UI
 Priority: 3
 Units (Story Points): -
