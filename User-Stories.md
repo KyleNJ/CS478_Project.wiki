@@ -1,6 +1,6 @@
 User Stories and Prioritization:
 
-1: 
+*1: 
 Title: Log in feature
 Priority: 1
 Units (Story Points): 3
