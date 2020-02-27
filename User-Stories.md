@@ -93,4 +93,6 @@ Priority: 5
 
 Units (Story Points): - 8
 
-As a user I want to be able to...
+As a user I want to be able to set up a link that I can 
+use when someone would like to donate or 
+transfer money to my account.
