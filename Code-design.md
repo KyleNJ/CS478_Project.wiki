@@ -1,1 +1,1 @@
-l
+Class diagram
