@@ -22,7 +22,7 @@ can enter my information to manage my credit cards.
 
 Priority: 1
 
-Units (Story Points): -
+Units (Story Points): - 6
 
 As user I want to be able to navigate the site easily in 
 
@@ -58,7 +58,7 @@ countries in order to manage all my accounts.
 
 Priority: 1
 
-Units (Story Points): - 
+Units (Story Points): - 3
 
 As a user I want to be able to adjust my settings on the 
 
@@ -67,7 +67,7 @@ website in order to better manage my credit cards.
 
 Priority: 1
 
-Units (Story Points): -
+Units (Story Points): - 8
 
 As a user I want to be able to use the website to manage my 
 
@@ -76,7 +76,7 @@ credit cards.
 
 Priority: 1
 
-Units (Story Points): - 
+Units (Story Points): - 2
 
 As a user I want to be able to change my name or surname in 
 
@@ -85,7 +85,7 @@ order to reflect who owns the cards.
 
 Priority: 3
 
-Units (Story Points): -
+Units (Story Points): - 2
 
 As a user I want to be able to use the website easily in 
 
