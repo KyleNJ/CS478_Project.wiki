@@ -11,7 +11,7 @@
 * Discussion of plans moving forward and errors with the program.
 * Planning on meeting on Friday with Dr. Han.
 * Assignment of working: Marko (Main Page), Kyle (Card Page), James (Settings).
-##4/3/2020
+## 4/3/2020
 * Discussed proper utilization of github where instead of one zip folder for all of the code having separate files for each page in code section.
 * Discussed a plan going forward with who will work one each section with Marko being assigned the login and register page, James being assigned the settings page, and Kyle working on the home page and credit card management pages.
 * Discussed what tables are required in the database and some of the fields in each table.
