@@ -31,3 +31,7 @@
 6 User ID
 * Bank account table: 1 Bank account number
 With the rest of the table being undecided at the moment
+## 4/7/2020
+* Discussion on database structure for transfer database and total amount connected to the cards. The location of which has not been decided.
+* Previous week's database structure is still valid and was discussed.
+* Plans to work on the login, register, database, and card registration functionalities this week.
