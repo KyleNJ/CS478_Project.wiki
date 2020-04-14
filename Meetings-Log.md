@@ -35,3 +35,9 @@ With the rest of the table being undecided at the moment
 * Discussion on database structure for transfer database and total amount connected to the cards. The location of which has not been decided.
 * Previous week's database structure is still valid and was discussed.
 * Plans to work on the login, register, database, and card registration functionalities this week.
+## 4/14/2020
+* Look into ORM (Object-Relational Mapping) for Database Relations for make the databases easier.
+* Discussion of Phase II and set a deadline for Wednesday for assignments of tasks.
+* Tasks discussed and assignments - Kyle - Transfer Funds, James - Refactor Database using ORM, Marko - Graphs.
+* Discussion of what has been done within Phase I.
+* Be sure to add more specific descriptions to code updates.
