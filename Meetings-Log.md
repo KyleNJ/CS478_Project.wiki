@@ -41,3 +41,6 @@ With the rest of the table being undecided at the moment
 * Tasks discussed and assignments - Kyle - Transfer Funds, James - Refactor Database using ORM, Marko - Graphs.
 * Discussion of what has been done within Phase I.
 * Be sure to add more specific descriptions to code updates.
+## 4/21/2020
+* Discussion of adapting database interactions with ORM.
+* Discussion of current database interaction.
